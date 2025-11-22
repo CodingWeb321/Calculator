@@ -1,0 +1,101 @@
+/* Global Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  color: white;
+}
+
+/* Main container */
+main {
+  width: 80%;
+  max-width: 360px;
+  margin: 0 auto;
+  background-color: black;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Input display */
+input {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 5px;
+  text-align: right;
+}
+
+/* All buttons container */
+.All {
+  display: flex;
+  width: 100%;
+  gap: 5px; /* space between columns */
+}
+
+/* Columns */
+.numberButtons {
+  flex: 2; /* bigger column for numbers */
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.operatorButtons,
+.controlButtons {
+  flex: 1; /* smaller columns */
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Number button rows */
+.numberButtons .row {
+  display: flex;
+  gap: 5px;
+}
+
+/* Buttons style */
+button {
+  flex: 1; /* fill row or column */
+  padding: 15px;
+  font-size: 1.2rem;
+  background-color: gray;
+  color: white;
+  border: none;
+  border-radius: 1px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: darkgray;
+}
+
+/* Optional: Different colors for operator/control buttons */
+.operatorButtons button {
+  background-color: orange;
+}
+
+.operatorButtons button:hover {
+  background-color: darkorange;
+}
+
+.controlButtons button {
+  background-color: crimson;
+}
+
+.controlButtons button:hover {
+  background-color: darkred;
+}
